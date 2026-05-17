@@ -1,0 +1,13 @@
+Ahmed Raza builds AI systems and RAG pipelines.
+
+Ahmed uses Ubuntu Linux for AI development.
+
+Ahmed works with Ollama and local AI models.
+
+RAG means Retrieval-Augmented Generation.
+
+Python is commonly used for AI automation.
+
+Docker helps deploy applications consistently.
+
+Embeddings convert meaning into vectors.
